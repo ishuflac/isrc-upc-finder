@@ -2,91 +2,90 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Distro Finder</title>
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
-    <!-- Google Fonts - Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
-    <!-- Custom CSS -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ISRC &amp; UPC Finder – Search Music Codes Online | isrcupcfinder</title>
+    <meta name="description" content="Find the ISRC or UPC code, label and release date of any song or album. Paste a Spotify link, a code or a title.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Ishwar Kumar">
+    <meta name="theme-color" content="#09090b">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ISRC &amp; UPC Finder – Search Music Codes Online | isrcupcfinder">
+    <meta property="og:description" content="Find the ISRC or UPC code, label and release date of any song or album. Paste a Spotify link, a code or a title.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"isrcupcfinder","applicationCategory":"MusicApplication","operatingSystem":"Any","author":{"@type":"Person","name":"Ishwar Kumar","email":"info@ishwarkumar.in"}}</script>
 </head>
 <body>
-    <header class="container-fluid py-3">
-        <div class="container d-flex justify-content-between align-items-center">
-            <a class="navbar-brand text-white fs-4 fw-bold" href="#">Distro Finder</a>
-        </div>
+    <div class="bg" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span><span class="orb orb-c"></span><span class="grid"></span></div>
+    <header class="wrap top">
+        <a class="brand" href="index.html"><img src="favicon.svg" alt="" width="28" height="28">isrcupcfinder</a>
+        <nav><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav>
     </header>
 
-    <main class="container my-5">
-        <h1 class="text-center text-white mb-3">Instant Music Metadata Lookup</h1>
-        <p class="text-center text-white-50 mb-5">Search songs or albums by name or URL to quickly access verified music metadata, including artist, album, label, distributor, and release details.</p>
+    <main class="wrap">
+        <section class="hero">
+            <div>
+                <p class="eyebrow">🎵 Music metadata lookup</p>
+                <h1>Find the code behind <span class="grad">any release</span></h1>
+                <p>Paste a Spotify link, a code or a title to see the artist, label, release date and ISRC or UPC.</p>
+            </div>
+        <ul class="chips"><li>⚡ Instant results</li><li>🔗 Spotify link</li><li>🏷️ Label &amp; date</li><li>📋 One-tap copy</li></ul>
+        </section>
 
-        <!-- AdSense Horizontal Banner Placeholder -->
-        <div class="adsense-horizontal-banner mb-4 text-center">
-            <!-- Google AdSense Code Here -->
-            <div class="ad-placeholder">Horizontal Ad Banner (728x90)</div>
-        </div>
-
-        <div class="card custom-card p-4">
-            <div class="d-flex justify-content-center mb-4">
-                <ul class="nav nav-pills custom-tabs" id="myTab" role="tablist">
-                    <li class="nav-item" role="presentation">
-                        <button class="nav-link active" id="isrc-tab" data-bs-toggle="tab" data-bs-target="#isrc" type="button" role="tab" aria-controls="isrc" aria-selected="true">ISRC Finder</button>
-                    </li>
-                    <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="upc-tab" data-bs-toggle="tab" data-bs-target="#upc" type="button" role="tab" aria-controls="upc" aria-selected="false">UPC Finder</button>
-                    </li>
-                </ul>
+        <section class="finder">
+            <div class="tabs" role="group" aria-label="Search type">
+                <button type="button" data-type="isrc" aria-pressed="true">ISRC finder</button>
+                <button type="button" data-type="upc" aria-pressed="false">UPC finder</button>
             </div>
 
-            <div class="tab-content" id="myTabContent">
-                <div class="tab-pane fade show active" id="isrc" role="tabpanel" aria-labelledby="isrc-tab">
-                    <h2 class="text-white text-center mb-4">Find by ISRC</h2>
-                    <form id="isrc-form" class="row g-3 justify-content-center">
-                        <div class="col-md-8">
-                            <input type="text" class="form-control custom-input" id="isrc-query" placeholder="Enter a Spotify Track Link, ISRC, or Track Title.">
-                        </div>
-                        <div class="col-md-auto">
-                            <button type="submit" class="btn custom-btn-primary"><i class="bi bi-search"></i> Find ISRC</button>
-                        </div>
-                    </form>
-                </div>
-                <div class="tab-pane fade" id="upc" role="tabpanel" aria-labelledby="upc-tab">
-                    <h2 class="text-white text-center mb-4">Find by UPC</h2>
-                    <form id="upc-form" class="row g-3 justify-content-center">
-                        <div class="col-md-8">
-                            <input type="text" class="form-control custom-input" id="upc-query" placeholder="Enter a Spotify Album Link, UPC, or Album Title.">
-                        </div>
-                        <div class="col-md-auto">
-                            <button type="submit" class="btn custom-btn-primary"><i class="bi bi-search"></i> Find UPC</button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-            <div id="results-and-ad-container" class="mt-5">
-                <div id="results-container"></div>
-                <!-- AdSense Rectangle Ad Placeholder -->
-                <div class="adsense-rectangle-ad text-center">
-                    <!-- Google AdSense Code Here -->
-                    <div class="ad-placeholder">Rectangle Ad (300x250)</div>
-                </div>
-            </div>
-        </div>
+            <form id="search-form">
+                <input id="query" type="text" maxlength="200" autocomplete="off" aria-label="Spotify link, code or title">
+                <button id="submit" type="submit"></button>
+            </form>
+        </section>
+
+        <div id="results" aria-live="polite"></div>
+
+        <section class="prose">
+            <h2>What is an ISRC?</h2>
+            <p>An International Standard Recording Code is a 12-character identifier for one specific recording. A remix, a live take or a radio edit normally gets its own ISRC, so it helps you tell versions apart that share a title.</p>
+            <h2>What is a UPC?</h2>
+            <p>A Universal Product Code identifies a release as a product, such as a single, EP or album. Every track on an album has its own ISRC, while the album as a whole has one UPC.</p>
+            <h2>How to search</h2>
+            <p>Choose a finder, then paste a Spotify link for the most exact match. Title searches return the closest single result, so add the artist name if the wrong version appears.</p>
+            <h2>Common questions</h2>
+            <details><summary>Where does the data come from?</summary><p>From the Spotify Web API. Check important details with your distributor or label.</p></details>
+            <details><summary>Why is a release missing?</summary><p>It may not be on Spotify, or may not be available through the API.</p></details>
+            <details><summary>Can I see the distributor?</summary><p>No. Spotify does not provide distributor information.</p></details>
+        </section>
     </main>
 
-    <footer class="footer mt-auto py-3 text-white-50 text-center">
-        <div class="container">
-            <span>© 2025 Ishwar Kumar. All rights reserved.</span>
-        </div>
-    </footer>
+    <footer class="wrap">© 2026 isrcupcfinder by Ishwar Kumar. All rights reserved. Not affiliated with Spotify. <a href="mailto:info@ishwarkumar.in">info@ishwarkumar.in</a></footer>
 
-    <!-- Bootstrap 5 JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Custom JS -->
+    <template id="result-template">
+        <article class="result">
+            <div class="banner">
+                <img data-field="cover" alt="Cover art">
+                <div>
+                    <h2 data-field="title"></h2>
+                    <p data-field="artist"></p>
+                </div>
+            </div>
+            <div class="codebox">
+                <div><span data-field="codeType"></span><b class="code" data-field="code"></b></div>
+                <button type="button" class="copy">Copy</button>
+            </div>
+            <ul class="facts">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg><span>Release date</span><strong data-field="releaseDate"></strong></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-7 7zM7.5 8h.01"/></svg><span>Label</span><strong data-field="label"></strong></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0M20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg><span>Platform</span><strong>Spotify</strong></li>
+            </ul>
+            <a class="listen" data-field="url" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Listen on Spotify</a>
+        </article>
+    </template>
+
     <script src="script.js"></script>
+    <script src="protect.js"></script>
 </body>
 </html>
-
