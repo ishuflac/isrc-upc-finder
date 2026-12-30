@@ -1,5 +1,7 @@
-const CLIENT_ID = '71ef4e2ab1b24e04b8d78005c1e0797a';
-const CLIENT_SECRET = '6b935357c20340b48d9d42858b252673';
+// NOTE: Add your own Spotify API credentials below, or better, keep them on a backend server.
+// Never commit real API keys to a public repository.
+const CLIENT_ID = 'YOUR_SPOTIFY_CLIENT_ID';
+const CLIENT_SECRET = 'YOUR_SPOTIFY_CLIENT_SECRET';
 
 let spotifyToken = null;
 let tokenExpiryTime = 0;
